@@ -70,7 +70,7 @@ RUN cp -a --parents /usr/local/bin/redis-server /out \
 # Distroless, matched to the Debian release the Redis image is built on. The
 # binaries are copied out dynamically linked, so a mismatched glibc is a
 # container that exits before it logs anything.
-FROM gcr.io/distroless/base-debian13:nonroot@sha256:7088bf1cdc94a65af4e0d5ad94518ed489a372dec1ece38ff4411c6c15fb5864
+FROM gcr.io/distroless/base-debian13:nonroot@sha256:b829eafe301110cc1d4e506c54a34d3bec972934911e26c10cbd2900f85ab252
 
 LABEL org.opencontainers.image.source="https://github.com/irondragonservices/iron-redis"
 LABEL org.opencontainers.image.description="Hardened base image for running Redis"
